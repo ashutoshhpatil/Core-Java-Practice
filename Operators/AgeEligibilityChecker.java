@@ -5,7 +5,7 @@ public class AgeEligibilityChecker {
 
    void info() {
       if (this.age <= 0) {
-         System.out.println("Please enter corret age");
+         System.out.println("Please enter correct age");
       } else if (this.age > 0 && this.age <= 18) {
          System.out.println("Teenager");
       } else if (this.age > 18 && this.age <= 45) {
